@@ -44,6 +44,8 @@ it is not a browser chatbot and does not request microphone access.
 ## Assets and licenses
 
 - Original website and mascot code: MIT; see `LICENSE`.
+- The footer and project README use the official full-color [Neon logos](https://neon.com/brand)
+  with their supplied clear space. The logos remain Neon's trademarks.
 - Manrope: self-hosted variable font from Google Fonts, SIL Open Font License;
   see `dist/assets/manrope-OFL.txt`.
 - Android panel screenshot: Miu project, from `assets/miu-android-assistant.png`.
@@ -54,4 +56,4 @@ it is not a browser chatbot and does not request microphone access.
   from the download page. This website does not bundle or run a language model.
 
 The site makes no analytics calls or third-party font requests. Hosting providers
-may retain ordinary connection logs. Following a GitHub link leaves the site.
+may retain ordinary connection logs. Following a GitHub or sponsor link leaves the site.

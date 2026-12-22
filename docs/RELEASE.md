@@ -85,4 +85,4 @@ The optional Neon/Cloudflare catalog also needs a separately reviewed deployment
 
 Upload only reviewed artifacts after confirming the target repository, source commit, release notes, and account settings. Publish checksums with the release, download the assets again and verify their hashes, and link the matching source commit and build evidence. Mark a preview release accurately and describe outstanding manual checks. The Windows executable is unsigned. Android APKs use the retained project signing key; checksums establish file integrity, not independent trust in the publisher.
 
-Neon eligibility and an application draft are in [NEON_SPONSORSHIP.md](NEON_SPONSORSHIP.md). Repository publication does not automatically enable GitHub Sponsors, guarantee a sponsorship, or authorize a sponsor badge.
+See [Neon sponsorship](NEON_SPONSORSHIP.md) for the current logo placements and maintenance commitments. Publishing a release does not renew or change a sponsorship.

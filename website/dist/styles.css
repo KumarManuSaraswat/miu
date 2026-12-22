@@ -27,4 +27,13 @@
 .offline-inner>*{min-width:0}.offline-miu{max-width:100%}
 @media(max-width:760px){.offline-inner{grid-template-columns:minmax(0,1fr)}.reaction-picker button{min-height:44px}}
 @media(hover:none){.reaction-picker p{font-size:0}.reaction-picker p:after{content:'TAP MIU. TRY A LITTLE EXPRESSION.';font-size:9px}}
+.footer-top .sponsor{display:inline-flex;align-items:center;gap:12px;margin-left:auto;min-height:44px;color:var(--muted);font-size:13px;font-weight:600;white-space:nowrap;border-radius:6px}
+.sponsor img{width:104px;height:auto}
+.sponsor:hover span{text-decoration:underline;text-underline-offset:4px}
+.sponsor + .back-top{margin-left:0}
+@media(max-width:760px){
+  .footer-top{flex-wrap:wrap}
+  .footer-top .sponsor{order:1;flex-basis:100%;justify-content:center;padding:12px 0;border-block:1px solid var(--line)}
+  .sponsor + .back-top{margin-left:auto}
+}
 @media(prefers-reduced-motion:reduce){.gaze{transform:none}}

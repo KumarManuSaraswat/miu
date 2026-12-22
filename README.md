@@ -10,6 +10,16 @@ Built by a group of developers led by **Ancient Dragon**. Miu's included offline
 
 [Website](https://miu-companion.vercel.app) · [Downloads](https://github.com/KumarManuSaraswat/miu/releases) · [Build status](https://github.com/KumarManuSaraswat/miu/actions/workflows/windows.yml) · [Commands](docs/COMMANDS.md) · [Support](SUPPORT.md) · [Contribute](CONTRIBUTING.md)
 
+<p align="center">
+  <a href="https://neon.com">
+    <strong>Sponsored by</strong>&nbsp;&nbsp;
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KumarManuSaraswat/miu/main/website/dist/assets/neon-logo-dark-color-safe-area.svg">
+      <img src="https://raw.githubusercontent.com/KumarManuSaraswat/miu/main/website/dist/assets/neon-logo-light-color-safe-area.svg" alt="Neon" width="116" align="middle">
+    </picture>
+  </a>
+</p>
+
 ## Android
 
 Download the signed **[Miu Android APK](https://github.com/KumarManuSaraswat/miu/releases/tag/v1.0.1)** on a phone and open it to install. The native Android app includes Gemma 3 1B for offline chat, 24 animated reactions, tap-to-talk using Android speech services, local phone commands, a floating mascot, and the optional Neon-backed preset catalog. Allow about 3 GB free storage for installation and first-use preparation. A 64-bit ARM phone with Android 9+ and at least 4 GB RAM is recommended. Voice requires microphone permission and a suitable installed English speech pack; typing works independently.
@@ -111,6 +121,6 @@ Public packages use explicit file allowlists and include SHA-256 checksums. Loca
 
 Start with [CONTRIBUTING.md](CONTRIBUTING.md). Bug reports, documentation improvements, accessibility feedback, and reproducible speech issues are welcome. Use [SUPPORT.md](SUPPORT.md) for help and [SECURITY.md](SECURITY.md) for private vulnerability reports. See the [code of conduct](CODE_OF_CONDUCT.md), [governance](GOVERNANCE.md), and [changelog](CHANGELOG.md).
 
-Miu is an independent project maintained by its repository owner and contributors. Original Miu source is under the [MIT license](LICENSE); upstream components retain their own licenses. It is not affiliated with the services it optionally connects to.
+Miu is an independent project maintained by its repository owner and contributors. Original Miu source is under the [MIT license](LICENSE). Upstream components retain their own licenses.
 
-The [Neon sponsorship preparation notes](docs/NEON_SPONSORSHIP.md) describe eligibility and the remaining application steps. Neon does not require a project to use its database to apply. No sponsorship or funding is currently claimed.
+Thank you to [Neon](https://neon.com) for sponsoring Miu through its [Open Source Program](docs/NEON_SPONSORSHIP.md). The [community preset catalog](#neon-community-catalog) uses Neon Postgres. Offline chat works without a Neon account or connection.
